@@ -1,10 +1,10 @@
 Her ligger nødvendige dokumenter i prosjektet. 
 
-# Arbeidskontrakt 
+## Arbeidskontrakt 
 
-# Prosjektplan 
+## Prosjektplan 
 
-# Visjonsdokument 
+## Visjonsdokument 
 
-# Prosjektrapport
+## Prosjektrapport
 
